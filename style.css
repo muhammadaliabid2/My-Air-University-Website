@@ -1,0 +1,133 @@
+/* External CSS file - used by all pages */
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f6f9;
+    margin: 0;
+    padding: 0;
+}
+
+/* header and menu */
+header {
+    background-color: #1e4e79;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+    color: yellow;
+}
+
+.container, main {
+    width: 80%;
+    margin: 20px auto;
+    background-color: white;
+    padding: 20px;
+}
+
+h2 {
+    color: #1e4e79;
+}
+
+/* table */
+table {
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th, td {
+    border: 1px solid #999;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #1e4e79;
+    color: white;
+}
+
+/* form */
+form {
+    padding: 15px;
+}
+
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"], input[type="email"], input[type="password"],
+input[type="tel"], input[type="date"], input[type="number"],
+select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+fieldset {
+    border: 1px solid #1e4e79;
+    padding: 10px 15px;
+    margin-bottom: 10px;
+}
+
+legend {
+    font-weight: bold;
+    color: #1e4e79;
+}
+
+.options label {
+    display: inline;
+    font-weight: normal;
+    margin-right: 15px;
+}
+
+.group-title {
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.error {
+    color: red;
+}
+
+.buttons {
+    margin-top: 15px;
+}
+
+button {
+    padding: 8px 20px;
+    border: none;
+    border-radius: 4px;
+    background-color: #1e4e79;
+    color: white;
+    cursor: pointer;
+}
+
+/* Task 5: submit button turns green on hover */
+button[type="submit"] {
+    transition: 0.3s;
+}
+
+button[type="submit"]:hover {
+    background-color: green;
+}
+
+/* footer */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: #ddd;
+}

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AICT Lab - Registration Form</title>
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- Task 5: internal css, h1 with text shadow and different colour -->
+    <style>
+        h1 {
+            color: #149bd9;
+            text-shadow: 2px 2px 4px black;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Registration Form</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="form.html">Registration Form</a>
+            <a href="login.html">Login</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <main>
+        <form id="regForm" action="#" method="post">
+
+            <!-- Task 3: personal fields inside fieldset -->
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <label for="fullname">Full Name</label>
+                <input type="text" id="fullname" name="fullname"
+                       placeholder="Enter your full name"
+                       required minlength="3" maxlength="40"
+                       pattern="[A-Za-z ]+"
+                       title="Only letters and spaces are allowed">
+
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email"
+                       placeholder="name@example.com" required>
+
+                <label for="phone">Mobile Number</label>
+                <input type="tel" id="phone" name="phone"
+                       placeholder="03XXXXXXXXX"
+                       required pattern="03[0-9]{9}"
+                       title="Enter 11 digits starting with 03">
+
+                <!-- Task 3: CNIC field -->
+                <label for="cnic">CNIC</label>
+                <input type="text" id="cnic" name="cnic"
+                       placeholder="12345-1234567-1"
+                       required pattern="[0-9]{5}-[0-9]{7}-[0-9]"
+                       title="Enter CNIC like 12345-1234567-1 (with dashes)">
+
+                <!-- Task 4: max so future date cannot be chosen -->
+                <label for="dob">Date of Birth</label>
+                <input type="date" id="dob" name="dob" max="2026-12-07" required>
+
+                <label for="age">Age</label>
+                <input type="number" id="age" name="age"
+                       min="16" max="40" required>
+
+                <p class="group-title">Gender</p>
+                <div class="options">
+                    <label><input type="radio" name="gender" value="male" required> Male</label>
+                    <label><input type="radio" name="gender" value="female"> Female</label>
+                    <label><input type="radio" name="gender" value="other"> Other</label>
+                </div>
+
+                <!-- Task 3: city dropdown -->
+                <label for="city">City</label>
+                <select id="city" name="city" required>
+                    <option value="">-- Select City --</option>
+                    <option value="islamabad">Islamabad</option>
+                    <option value="rawalpindi">Rawalpindi</option>
+                    <option value="lahore">Lahore</option>
+                    <option value="karachi">Karachi</option>
+                    <option value="peshawar">Peshawar</option>
+                    <option value="multan">Multan</option>
+                </select>
+
+                <!-- Task 3: profile picture -->
+                <label for="pic">Profile Picture</label>
+                <input type="file" id="pic" name="pic" accept="image/*">
+            </fieldset>
+
+            <label for="program">Program</label>
+            <select id="program" name="program" required>
+                <option value="">-- Select Program --</option>
+                <option value="bscs">BS Computer Science</option>
+                <option value="bsit">BS Information Technology</option>
+                <option value="bsse">BS Software Engineering</option>
+                <option value="bsai">BS Artificial Intelligence</option>
+            </select>
+
+            <p class="group-title">Interests</p>
+            <div class="options">
+                <label><input type="checkbox" name="interest" value="web"> Web Development</label>
+                <label><input type="checkbox" name="interest" value="ai"> AI</label>
+                <label><input type="checkbox" name="interest" value="networking"> Networking</label>
+            </div>
+
+            <!-- Task 4: password needs 1 digit and 1 capital letter -->
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   required minlength="8"
+                   pattern="(?=.*[0-9])(?=.*[A-Z]).{8,}"
+                   title="Minimum 8 characters, at least one number and one capital letter">
+
+            <label for="confirm">Confirm Password</label>
+            <input type="password" id="confirm" name="confirm" required>
+            <span id="msg" class="error"></span>
+
+            <label for="comments">Comments</label>
+            <textarea id="comments" name="comments" rows="4"
+                      maxlength="200"></textarea>
+
+            <label class="terms">
+                <input type="checkbox" id="terms" required> I agree to the lab rules
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Submit</button>
+                <button type="reset">Reset</button>
+            </div>
+
+        </form>
+
+        <p><a href="index.html">&laquo; Back to Home</a></p>
+    </main>
+
+    <footer>
+        <p>Muhammad Ali Abid | BSIT | 1<sup>st</sup>Semester | 2601523</p>
+    </footer>
+
+</body>
+</html>

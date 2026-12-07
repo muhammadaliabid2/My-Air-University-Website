@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AICT Lab - Login</title>
+
+    <!-- external css -->
+    <link rel="stylesheet" href="CSS/style.css">
+
+    <!-- internal css -->
+    <style>
+        .login-box {
+            max-width: 350px;
+            margin: 30px auto;
+            border: 2px solid #1e4e79;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Student Login</h1>
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="form.html">Registration Form</a>
+            <a href="login.html">Login</a>
+            <a href="about.html">About</a>
+            <a href="gallery.html">Gallery</a>
+        </nav>
+    </header>
+
+    <main>
+        <form class="login-box" action="#" method="post">
+
+            <label for="username">Username</label>
+            <input type="text" id="username" name="username"
+                   placeholder="Enter username"
+                   required minlength="5"
+                   title="Username must be at least 5 characters">
+
+            <label for="password">Password</label>
+            <input type="password" id="password" name="password"
+                   placeholder="Enter password"
+                   required minlength="8"
+                   title="Password must be at least 8 characters">
+
+            <label class="terms">
+                <input type="checkbox" id="remember" name="remember"> Remember me
+            </label>
+
+            <div class="buttons">
+                <button type="submit">Login</button>
+            </div>
+
+            <!-- inline css -->
+            <p style="text-align: center; font-size: 14px;">Don't have an account? <a href="form.html">Register here</a></p>
+        </form>
+    </main>
+
+    <footer>
+        <p>Muhammad Ali Abid | BSIT | 1<sup>st</sup>Semester | 2601523</p>
+    </footer>
+
+</body>
+</html>
